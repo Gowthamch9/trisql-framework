@@ -194,10 +194,10 @@ The 20% improvement over the single-prompt baseline demonstrates the effectivene
 
 ## Author
 
-Built by [Your Name] as part of independent research into Text-to-SQL frameworks.
+Built by Gowtham Venkat Eathamokkala as part of independent research into Text-to-SQL frameworks.
 
-- LinkedIn: [your LinkedIn URL]
-- GitHub: [your GitHub URL]
+- LinkedIn: https://www.linkedin.com/in/gowtham-eathamokkala
+- GitHub: https://www.github.com/Gowthamch9
 
 ---
 
